@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="MusicFlow — artistic dark band/musician HTML template with an embedded music player." />
+<link rel="icon" href="/favicon.ico" />
+<title>MusicFlow — Band & Musician</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: { ink:'#E5E7EB', bg:'#0B0F1A', panel:'#0F1525', border:'#1F2A3A', brand:'#A855F7', neon:'#22D3EE' },
+        borderRadius: { '2xl': '1.25rem' },
+        boxShadow: { soft: '0 18px 44px -20px rgba(0,0,0,.5)' }
+      }
+    }
+  }
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/styles.css" />
+
+  </head>
+  <body class="bg-[var(--bg)] text-[var(--ink)] antialiased">
+    <header class="sticky top-0 z-50 backdrop-blur border-b border-[var(--border)] bg-[color-mix(in_srgb,rgba(11,15,26,0.92)_92%,transparent)]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 font-extrabold tracking-tight" style="font-family:'Space Grotesk', sans-serif;">
+      <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-[var(--brand)] to-[var(--neon)]"></div>
+      <span class="text-xl text-[var(--ink)]">MusicFlow</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-6 text-[var(--ink)]">
+      <a class="text-sm hover:text-[var(--neon)]" href="music.html">Music</a>
+      <a class="text-sm hover:text-[var(--neon)]" href="tour.html">Tour</a>
+      <a class="text-sm hover:text-[var(--neon)]" href="about.html">About</a>
+      <a class="text-sm hover:text-[var(--neon)]" href="contact.html">Contact</a>
+    </nav>
+    <details class="md:hidden text-[var(--ink)]">
+      <summary class="cursor-pointer px-3 py-1 border rounded-lg border-[var(--border)]">Menu</summary>
+      <div class="mt-2 grid gap-2">
+        <a href="music.html" class="py-1">Music</a>
+        <a href="tour.html" class="py-1">Tour</a>
+        <a href="about.html" class="py-1">About</a>
+        <a href="contact.html" class="py-1">Contact</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+    <main class="py-16 md:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h1 class="text-3xl font-bold">Tour</h1>
+      <div class="mt-8 grid-auto">
+        <div class="card">
+          <div class="flex items-center justify-between gap-4">
+            <div>
+              <div class="font-semibold">Berlin, DE</div>
+              <div class="text-slate-300 text-sm">Kesselhaus — 12 Dec 2025</div>
+            </div>
+            <a class="btn btn-brand" href="#">Tickets</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="flex items-center justify-between gap-4">
+            <div>
+              <div class="font-semibold">Paris, FR</div>
+              <div class="text-slate-300 text-sm">Le Trianon — 15 Dec 2025</div>
+            </div>
+            <a class="btn btn-brand" href="#">Tickets</a>
+          </div>
+        </div>
+        <div class="card">
+          <div class="flex items-center justify-between gap-4">
+            <div>
+              <div class="font-semibold">Bucharest, RO</div>
+              <div class="text-slate-300 text-sm">Arenele Romane — 20 Dec 2025</div>
+            </div>
+            <a class="btn btn-brand" href="#">Tickets</a>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="border-t border-[var(--border)] mt-24">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid gap-8 md:grid-cols-4 text-[var(--ink)]">
+    <div>
+      <div class="flex items-center gap-2 font-extrabold" style="font-family:'Space Grotesk', sans-serif;">
+        <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-[var(--brand)] to-[var(--neon)]"></div>
+        <span class="text-lg">MusicFlow</span>
+      </div>
+      <p class="mt-4 text-sm/6 text-slate-300">Artistic dark site for bands & solo artists.</p>
+    </div>
+    <nav>
+      <h4 class="font-semibold mb-3">Explore</h4>
+      <ul class="space-y-2 text-sm text-slate-300">
+        <li><a href="music.html">Music</a></li>
+        <li><a href="tour.html">Tour</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <nav>
+      <h4 class="font-semibold mb-3">Social</h4>
+      <ul class="space-y-2 text-sm text-slate-300">
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">TikTok</a></li>
+        <li><a href="#">YouTube</a></li>
+        <li><a href="#">Spotify</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h4 class="font-semibold mb-3">Newsletter</h4>
+      <p class="text-sm text-slate-300">New releases & tour alerts.</p>
+      <form class="mt-3 flex gap-2" onsubmit="event.preventDefault(); alert('Subscribed!')">
+        <input type="email" placeholder="Email address" class="flex-1 rounded-xl border border-[var(--border)] bg-transparent px-3 py-2 text-[var(--ink)]"/>
+        <button class="px-4 py-2 rounded-xl bg-gradient-to-r from-[var(--brand)] to-[var(--neon)] text-white">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="py-4 text-center text-xs text-slate-400">© 2025 MusicFlow. All rights reserved.</div>
+</footer>
+
+  </body>
+</html>
